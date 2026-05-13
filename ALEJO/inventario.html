@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inventario</title>
+<link rel="stylesheet" href="inventario.css">
+</head>
+<body>
+
+<aside class="sidebar">
+  <div>
+    <h2>fity<span>GO</span></h2>
+    <nav class="menu">
+      <a href="interfaz.html">Inicio</a>
+      <a href="inventario.html">Inventario</a>
+      <a href="usuarios.html">Usuarios</a>
+      <a href="roles.html">Roles</a>
+    </nav>
+  </div>
+</aside>
+
+<div class="main">
+  <div class="top">
+    <h1>Inventario</h1>
+    <a href="agregar.html" class="btn-add">+ Agregar producto</a>
+  </div>
+
+  <div class="table-container">
+    <table>
+      <tr>
+        <th>ID</th>
+        <th>Producto</th>
+        <th>Categoría</th>
+        <th>Precio</th>
+        <th>Stock</th>
+        <th>Acciones</th>
+      </tr>
+      <!-- Los productos se cargan aquí dinámicamente -->
+      <tbody id="tbody-productos"></tbody>
+    </table>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

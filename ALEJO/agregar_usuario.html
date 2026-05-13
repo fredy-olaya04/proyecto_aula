@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Registro de usuario</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; font-family:Arial,sans-serif; }
+body { display:flex; background:#79a6ff; }
+.sidebar { width:220px; height:100vh; background:linear-gradient(#0c2d57,#1a4d8f); color:white; padding:20px; display:flex; flex-direction:column; }
+.sidebar h2 span { color:#3fd26f; }
+.sidebar a { display:block; padding:12px; color:white; text-decoration:none; border-radius:6px; }
+.sidebar a:hover { background:rgba(0,255,85,0.9); }
+.main { flex:1; padding:30px; }
+.header { display:flex; justify-content:space-between; align-items:center; margin-bottom:20px; }
+.volver { color:#00ff55; text-decoration:none; font-weight:bold; }
+.form-container { background:white; padding:25px; border-radius:12px; box-shadow:0 3px 10px rgba(0,0,0,0.1); }
+.form-grid { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+.form-group { display:flex; flex-direction:column; }
+.form-group label { margin-bottom:5px; font-weight:bold; }
+.form-group input, .form-group select { padding:10px; border-radius:8px; border:1px solid #ccc; }
+.buttons { margin-top:20px; text-align:right; }
+.btn-cancel { padding:10px 15px; border-radius:8px; background:#ddd; text-decoration:none; color:black; margin-right:10px; }
+.btn-save { padding:10px 20px; border-radius:8px; background:#3fd26f; color:white; border:none; cursor:pointer; }
+.btn-save:hover { background:#35b95f; }
+</style>
+</head>
+<body>
+
+<aside class="sidebar">
+  <div>
+    <h2>fity<span>GO</span></h2>
+    <nav>
+      <a href="interfaz.html">Inicio</a>
+      <a href="inventario.html">Inventario</a>
+      <a href="usuarios.html">Usuarios</a>
+      <a href="roles.html">Roles</a>
+    </nav>
+  </div>
+</aside>
+
+<div class="main">
+  <div class="header">
+    <h1>Registro de usuario</h1>
+    <a href="usuarios.html" class="volver">← Volver</a>
+  </div>
+
+  <div class="form-container">
+    <!-- ✅ id="form-agregar-usuario" para que app.js lo detecte -->
+    <form id="form-agregar-usuario">
+      <div class="form-grid">
+
+        <div class="form-group">
+          <label for="nombre">Nombre completo</label>
+          <input type="text" id="nombre" required>
+        </div>
+
+        <div class="form-group">
+          <label for="correo">Correo electrónico</label>
+          <input type="email" id="correo" required>
+        </div>
+
+        <div class="form-group">
+          <label for="usuario">Usuario</label>
+          <input type="text" id="usuario" required>
+        </div>
+
+        <div class="form-group">
+          <label for="password">Contraseña</label>
+          <input type="password" id="password" required>
+        </div>
+
+        <div class="form-group">
+          <label for="confirmar">Confirmar contraseña</label>
+          <input type="password" id="confirmar" required>
+        </div>
+
+        <div class="form-group">
+          <label for="rol">Rol</label>
+          <select id="rol">
+            <option value="admin">Administrador</option>
+            <option value="user">Usuario</option>
+          </select>
+        </div>
+
+      </div>
+
+      <div class="buttons">
+        <a href="usuarios.html" class="btn-cancel">Cancelar</a>
+        <button type="submit" class="btn-save">Guardar</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

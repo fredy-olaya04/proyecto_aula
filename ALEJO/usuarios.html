@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Usuarios</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; font-family:Arial,sans-serif; }
+body { display:flex; background:#79a6ff; }
+.sidebar { width:220px; height:100vh; background:linear-gradient(#0c2d57,#1a4d8f); color:white; padding:20px; display:flex; flex-direction:column; justify-content:space-between; }
+.sidebar h2 span { color:#00ff55; }
+.sidebar a { display:block; padding:12px; color:white; text-decoration:none; border-radius:6px; }
+.sidebar a:hover { background:rgba(0,255,85,0.9); }
+.main { flex:1; padding:30px; }
+.top { display:flex; justify-content:space-between; align-items:center; margin-bottom:20px; }
+.top h1 { font-size:28px; }
+.btn-add { background:#3fd26f; color:white; padding:10px 15px; border-radius:8px; text-decoration:none; }
+.table-container { background:white; padding:20px; border-radius:10px; box-shadow:0 3px 10px rgba(0,0,0,0.1); }
+table { width:100%; border-collapse:collapse; }
+th, td { padding:12px; text-align:left; }
+th { background:#eee; }
+tr { border-bottom:1px solid #ddd; }
+.edit { background:#2d7ff9; color:white; padding:6px 10px; border-radius:5px; text-decoration:none; margin-right:5px; }
+.delete { background:#e74c3c; color:white; padding:6px 10px; border-radius:5px; text-decoration:none; cursor:pointer; }
+</style>
+</head>
+<body>
+
+<aside class="sidebar">
+  <div>
+    <h2>fity<span>GO</span></h2>
+    <nav>
+      <a href="interfaz.html">Inicio</a>
+      <a href="inventario.html">Inventario</a>
+      <a href="usuarios.html">Usuarios</a>
+      <a href="roles.html">Roles</a>
+    </nav>
+  </div>
+</aside>
+
+<div class="main">
+  <div class="top">
+    <h1>Gestión de Usuarios</h1>
+    <a href="agregar_usuario.html" class="btn-add">+ Nuevo usuario</a>
+  </div>
+
+  <div class="table-container">
+    <table>
+      <tr>
+        <th>ID</th>
+        <th>Nombre</th>
+        <th>Correo</th>
+        <th>Rol</th>
+        <th>Acciones</th>
+      </tr>
+      <!-- ✅ Los usuarios se cargan aquí dinámicamente -->
+      <tbody id="tbody-usuarios"></tbody>
+    </table>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

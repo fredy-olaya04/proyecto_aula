@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inicio — FityGO</title>
+<link rel="stylesheet" href="interfaz.css">
+
+<style>
+  /* Hora de actualización */
+  .ultima-act {
+    font-size: 12px;
+    color: #888;
+    margin-top: 8px;
+    text-align: right;
+  }
+  /* Logout como botón */
+  #btn-logout {
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+    padding: 8px 12px;
+    border-radius: 6px;
+    width: 100%;
+    text-align: left;
+  }
+  #btn-logout:hover { background: rgba(255,0,0,0.3); }
+</style>
+</head>
+
+<body>
+<div class="container">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div>
+      <h2>fity<span>GO</span></h2>
+      <nav class="menu">
+        <a href="interfaz.html">Inicio</a>
+        <a href="inventario.html">Inventario</a>
+        <a href="usuarios.html">Usuarios</a>
+        <a href="roles.html">Roles</a>
+      </nav>
+    </div>
+    <!-- Botón cerrar sesión -->
+    <button id="btn-logout">Cerrar sesión</button>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main">
+
+    <header>
+      <h3>Página de inicio</h3>
+      <!-- El nombre y rol se cargan dinámicamente -->
+      <div id="nombre-usuario" class="user">Cargando... 👤</div>
+    </header>
+
+    <h1>Bienvenido</h1>
+
+    <!-- CARDS -->
+    <div class="cards">
+
+      <div class="card">
+        <h4>Total productos</h4>
+        <!-- ✅ se actualiza automáticamente -->
+        <p id="total-productos">...</p>
+      </div>
+
+      <div class="card">
+        <h4>Productos en stock</h4>
+        <p id="total de unidades en stock">...</p>
+      </div>
+
+      <div class="card">
+        <h4>Categorías</h4>
+        <p id="total-categorias">...</p>
+      </div>
+
+      <div class="card">
+        <h4>Usuarios</h4>
+        <p id="total-usuarios">...</p>
+      </div>
+
+    </div>
+
+    <!-- Hora de última actualización -->
+    <p class="ultima-act" id="ultima-actualizacion">Cargando datos...</p>
+
+    <!-- TABLA STOCK BAJO -->
+    <div class="table">
+      <h3>Productos en stock </h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Producto</th>
+            <th>Categoría</th>
+            <th>Stock</th>
+          </tr>
+        </thead>
+        <!-- ✅ se rellena dinámicamente -->
+        <tbody id="tbody-bajos">
+          <tr><td colspan="3" style="text-align:center;color:#999;padding:15px;">Cargando...</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+  </main>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

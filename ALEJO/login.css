@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5f6f8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* CONTENEDOR */
+.container {
+    width: 900px;
+    height: 500px;
+    display: flex;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+/* LADO IZQUIERDO */
+.left {
+    width: 50%;
+    background: linear-gradient(135deg, #0c2d57, #1a4d8f);
+    color: white;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #3fd26f;
+}
+
+.left h2 {
+    font-weight: normal;
+    margin-top: 20px;
+    line-height: 1.4;
+}
+
+.left img {
+    width: 100%;
+    max-width: 250px;
+}
+
+/* LADO DERECHO */
+.right {
+    width: 50%;
+    background: white;
+    padding: 40px;
+}
+
+.right h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    font-size: 14px;
+    display: block;
+    margin-bottom: 5px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+input:focus {
+    border-color: #3fd26f;
+}
+
+/* opciones */
+.options {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    margin: 10px 0;
+}
+
+.options a {
+    text-decoration: none;
+    color: #3fd26f;
+}
+
+/* botón */
+button {
+    width: 100%;
+    padding: 12px;
+    background: #3fd26f;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    background: #35b95f;
+}
+
+/* registro */
+.register {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.register a {
+    color: #3fd26f;
+    text-decoration: none;
+}
