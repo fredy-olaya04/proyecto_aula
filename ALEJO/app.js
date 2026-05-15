@@ -425,15 +425,15 @@ async function cargarEstadisticas() {
 
     // Total de unidades sumando el stock de todos los productos
 
-    const bajos = productos.filter(p => Number(p.stock) <= 5);
+    const bajos = productos.filter(p => Number(p.stock) );
     const totalStock = productos.reduce((suma, p) => suma + Number(p.stock), 0);
-    if (el("productos-bajos")) el("productos-bajos").textContent = totalStock;
+    if (el("total-stock")) el("total-stock").textContent = totalStock;
 
     // Categorías únicas
-    const categorias = [...new Set(productos.map(p => p.categoria).filter(Boolean))];
-    if (el("total-categorias")) el("total-categorias").textContent = categorias.length || "—";
+    const totalcategorias = [...new Set(productos.map(p => p.categoria).filter(Boolean))];
+    if (el("total-categorias")) el("total-categorias").textContent = totalcategorias.length;
 
-    // ── Tabla stock bajo ───────────────────────
+    // ── Tabla stock bajo ─────────
     const tbody = el("tbody-bajos");
     if (tbody) {
       if (bajos.length === 0) {
